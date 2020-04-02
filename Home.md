@@ -1,3 +1,3 @@
 This plugin allows you to send test emails of WP Ultimo's email templates in Settings/Emails. 
 
-![](https://ibb.co/DwCXpz9)
+![](https://getkeypress.com/wp-content/uploads/2020/04/kp-wu-email-templates-screenshot-scaled.jpg)
